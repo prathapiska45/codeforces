@@ -15,12 +15,20 @@ int main()
 
            sort(temp.begin(),temp.end());
 
+           bool flag=true;
+
             for(int i=1;i<3;i++)
             {
                   if(temp[i]-temp[i-1]!=1)
-                  cout << "false";
+                  {
+                       flag=false;
+                       break;
+                  }
             }
 
-            cout << "true";
+            if(flag)
+            cout << "YES" << endl;
+            else
+            cout << "NO" << endl;
       }
 }
